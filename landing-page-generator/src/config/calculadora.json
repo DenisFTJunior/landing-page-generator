@@ -1,0 +1,118 @@
+{
+  "slug": "calculadora",
+  "route": "/calculadora",
+  "seo": {
+    "title": "Calculadora de ROI — Quanto Performance Está Custando ao Seu Negócio",
+    "description": "Descubra quanto dinheiro você está perdendo por causa de performance ruim no Lighthouse. Calculadora gratuita de ROI baseada em dados reais.",
+    "canonical": "https://acme.example.com/calculadora",
+    "openGraph": {
+      "title": "Calculadora de ROI de Performance Web",
+      "description": "Transforme performance técnica em argumento de CFO. Descubra a receita que está deixando na mesa.",
+      "image": "https://picsum.photos/1200/630",
+      "url": "https://acme.example.com/calculadora",
+      "siteName": "Acme Platform",
+      "type": "website"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "site": "@acme",
+      "creator": "@acme"
+    },
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Calculadora de ROI de Performance",
+        "url": "https://acme.example.com/calculadora",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "calc-hero",
+      "type": "hero",
+      "title": "Quanto Performance Está Custando ao Seu Negócio?",
+      "subtitle": "Descubra a receita que você está deixando na mesa por causa de um site lento.",
+      "body": "Estudos mostram que cada segundo adicional de carregamento pode reduzir conversões entre 5% e 20%. Use nossa calculadora para transformar dados técnicos em argumentos financeiros.",
+      "actions": [
+        { "label": "Calcular Agora", "href": "#calculator", "variant": "highlight" }
+      ],
+      "style": { "theme": "dark", "spacing": "xl", "alignment": "center" }
+    },
+    {
+      "id": "calc-features",
+      "type": "features",
+      "title": "O Que Esta Calculadora Faz",
+      "subtitle": "Performance como ativo financeiro.",
+      "layout": "3-column",
+      "items": [
+        {
+          "icon": "💸",
+          "title": "Perda Financeira Estimada",
+          "description": "Calcula quanto dinheiro você perde por mês e por ano com base no seu score do Lighthouse."
+        },
+        {
+          "icon": "📈",
+          "title": "Projeção de Crescimento",
+          "description": "Mostra a receita potencial se o site fosse otimizado para score 90+ no Lighthouse."
+        },
+        {
+          "icon": "🎯",
+          "title": "ROI Direto",
+          "description": "Transforma dados técnicos em argumentos de CFO com receita previsível e mensurável."
+        }
+      ],
+      "style": { "theme": "light", "spacing": "lg", "alignment": "center" }
+    },
+    {
+      "id": "calculator",
+      "type": "text",
+      "title": "Calculadora de ROI",
+      "body": "<div id='calculator-app'></div>",
+      "style": { "theme": "light", "spacing": "lg", "alignment": "center" }
+    },
+    {
+      "id": "calc-faq",
+      "type": "faq",
+      "title": "Como Funciona a Fórmula",
+      "subtitle": "Entenda a matemática por trás da calculadora.",
+      "items": [
+        {
+          "question": "Como é calculada a Receita Atual?",
+          "answer": "Receita Atual = Tráfego × Taxa de Conversão × Ticket Médio. Exemplo: 100.000 visitas × 1,5% conversão × R$ 300 = R$ 450.000/mês."
+        },
+        {
+          "question": "Como o Score do Lighthouse afeta a conversão?",
+          "answer": "Score 90-100: 0% perda. Score 80-89: 5% perda. Score 70-79: 10% perda. Score 60-69: 20% perda. Score 50-59: 30% perda. Abaixo de 50: 40% perda estimada."
+        },
+        {
+          "question": "Como é calculada a Conversão Potencial?",
+          "answer": "CR potencial = CR atual / (1 - % perda). Exemplo: Score 60 → perda 20%. Conversão 1,5% / (1 - 0,20) = 1,875%."
+        },
+        {
+          "question": "O que significa Receita Potencial?",
+          "answer": "Receita Potencial = Tráfego × CR potencial × Ticket Médio. É o quanto você faturaria se o site estivesse otimizado para score 90+."
+        },
+        {
+          "question": "Posso confiar nesses números?",
+          "answer": "A calculadora usa modelos simplificados baseados em estudos de performance da Google e da indústria. Os números são estimativas conservadoras — a perda real pode ser maior."
+        }
+      ],
+      "style": { "theme": "light", "spacing": "lg", "alignment": "center" }
+    },
+    {
+      "id": "calc-cta",
+      "type": "cta",
+      "title": "Pronto Para Recuperar Essa Receita?",
+      "subtitle": "Otimize seu site e pare de deixar dinheiro na mesa.",
+      "body": "Fale com nossos especialistas em performance web.",
+      "actions": [
+        { "label": "Falar com Especialista", "href": "/contact", "variant": "highlight" },
+        { "label": "Voltar ao Início", "href": "/", "variant": "outline" }
+      ],
+      "style": { "theme": "primary", "spacing": "xl", "alignment": "center" }
+    }
+  ]
+}

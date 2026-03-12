@@ -1,0 +1,232 @@
+{
+  "slug": "wires-landing",
+  "route": "/wires",
+  "header": {
+    "logoText": "WirePro",
+    "maxVisibleItems": 5
+  },
+  "seo": {
+    "title": "WirePro — Premium Electrical Wires & Cables",
+    "description": "High-quality electrical wires and cables for residential, commercial, and industrial applications. Fast shipping, competitive prices.",
+    "canonical": "https://wirepro.com/wires",
+    "openGraph": {
+      "title": "WirePro — Premium Electrical Wires & Cables",
+      "description": "High-quality electrical wires and cables for all applications. Fast shipping, competitive prices.",
+      "image": "https://wirepro.com/og-wires.jpg",
+      "url": "https://wirepro.com/wires",
+      "siteName": "WirePro",
+      "type": "website"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "site": "@wirepro",
+      "creator": "@wirepro"
+    },
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Premium Electrical Wires",
+        "description": "High-quality electrical wires and cables",
+        "brand": {
+          "@type": "Brand",
+          "name": "WirePro"
+        }
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "title": "Premium Electrical Wires & Cables",
+      "subtitle": "Fast, Reliable, and Built to Last",
+      "body": "Professional-grade electrical wires for residential, commercial, and industrial projects. Same-day shipping available.",
+      "actions": [
+        { "label": "Shop Now", "href": "#products", "variant": "highlight" },
+        { "label": "Get Quote", "href": "#cta", "variant": "outline" }
+      ],
+      "style": { "theme": "light", "spacing": "xl", "alignment": "center" }
+    },
+    {
+      "id": "features",
+      "type": "features",
+      "title": "Why Choose WirePro?",
+      "subtitle": "Quality you can trust, speed you deserve",
+      "layout": "split-60-40",
+      "items": [
+        { "title": "Lightning Fast", "description": "Same-day shipping on most orders", "icon": "⚡" },
+        { "title": "Premium Quality", "description": "UL certified and industry standards compliant", "icon": "✅" },
+        { "title": "Expert Support", "description": "Technical assistance from certified electricians", "icon": "👨‍🔧" },
+        { "title": "Bulk Discounts", "description": "Special pricing for large projects", "icon": "💰" },
+        { "title": "Wide Selection", "description": "All gauge sizes and types in stock", "icon": "📦" },
+        { "title": "Warranty Protected", "description": "10-year warranty on all products", "icon": "🛡️" }
+      ],
+      "style": { "theme": "primary", "spacing": "lg", "alignment": "center" }
+    },
+    {
+      "id": "products",
+      "type": "cards",
+      "title": "Our Best-Selling Wires",
+      "subtitle": "Professional grade electrical solutions",
+      "layout": "split-60-40",
+      "cardVariant": "gradient",
+      "items": [
+        {
+          "icon": "🔌",
+          "title": "Romex Cable",
+          "description": "12/2 NM-B copper building wire for residential wiring",
+          "actions": [{ "label": "View Details", "href": "#romex", "variant": "primary" }]
+        },
+        {
+          "icon": "⚡",
+          "title": "THHN/THWN-2",
+          "description": "14 AWG copper conductor for commercial applications",
+          "actions": [{ "label": "View Details", "href": "#thhn", "variant": "primary" }]
+        },
+        {
+          "icon": "🔋",
+          "title": "Service Entrance Cable",
+          "description": "4/0 aluminum SE cable for main power lines",
+          "actions": [{ "label": "View Details", "href": "#service", "variant": "primary" }]
+        },
+        {
+          "icon": "🏭",
+          "title": "MC Cable",
+          "description": "Metal-clad cable for industrial environments",
+          "actions": [{ "label": "View Details", "href": "#mc", "variant": "primary" }]
+        },
+        {
+          "icon": "🏠",
+          "title": "Low Voltage Wire",
+          "description": "16/2 thermostat and security system wire",
+          "actions": [{ "label": "View Details", "href": "#low-voltage", "variant": "primary" }]
+        },
+        {
+          "icon": "🔧",
+          "title": "Ground Wire",
+          "description": "6 AWG bare copper grounding conductor",
+          "actions": [{ "label": "View Details", "href": "#ground", "variant": "primary" }]
+        }
+      ],
+      "style": { "theme": "light", "spacing": "lg", "alignment": "center" }
+    },
+    {
+      "id": "quality",
+      "type": "split",
+      "layout": "split-50-50",
+      "mediaPosition": "right",
+      "title": "Uncompromising Quality Standards",
+      "subtitle": "Every wire meets or exceeds industry requirements",
+      "body": "All our electrical wires undergo rigorous testing and certification processes. We source from premium copper suppliers and maintain strict quality control at every manufacturing stage. Our products are UL listed, NEC compliant, and backed by comprehensive warranties.",
+      "media": {
+        "type": "image",
+        "src": "/assets/quality-testing.jpg",
+        "alt": "Electrical wire quality testing facility",
+        "width": 600,
+        "height": 400
+      },
+      "actions": [
+        { "label": "View Certifications", "href": "#certs", "variant": "secondary" }
+      ],
+      "style": { "theme": "secondary", "spacing": "xl", "alignment": "left" }
+    },
+    {
+      "id": "testimonials",
+      "type": "testimonials",
+      "title": "Trusted by Professionals",
+      "subtitle": "What electricians and contractors say about WirePro",
+      "layout": "split-60-40",
+      "items": [
+        {
+          "quote": "Fast shipping and excellent quality. WirePro is now my go-to supplier for all residential projects.",
+          "author": "Mike Johnson",
+          "role": "Licensed Electrician",
+          "rating": 5
+        },
+        {
+          "quote": "Bulk pricing saved us thousands on our commercial project. Customer service is outstanding.",
+          "author": "Sarah Chen",
+          "role": "Project Manager",
+          "rating": 5
+        },
+        {
+          "quote": "The quality is consistently excellent. Never had a single issue with their products in 5 years.",
+          "author": "David Martinez",
+          "role": "Electrical Contractor",
+          "rating": 5
+        }
+      ],
+      "style": { "theme": "accent", "spacing": "lg", "alignment": "center" }
+    },
+    {
+      "id": "faq",
+      "type": "faq",
+      "title": "Frequently Asked Questions",
+      "subtitle": "Everything you need to know about our electrical wires",
+      "items": [
+        { "question": "Do you offer same-day shipping?", "answer": "Yes, orders placed before 2 PM EST ship the same day for most in-stock items." },
+        { "question": "Are your wires UL certified?", "answer": "All our electrical wires are UL listed and meet NEC requirements for safe installation." },
+        { "question": "What's your return policy?", "answer": "We offer 30-day returns on unused materials. Custom cut orders are non-returnable." },
+        { "question": "Do you provide technical support?", "answer": "Yes, our team of certified electricians is available Monday-Friday 8 AM-6 PM EST." },
+        { "question": "Can I get bulk pricing for large projects?", "answer": "Absolutely! Contact our sales team for custom quotes on orders over $5,000." }
+      ],
+      "style": { "theme": "light", "spacing": "lg", "alignment": "left" }
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "title": "Ready to Wire Your Project?",
+      "subtitle": "Get premium electrical wires delivered fast",
+      "body": "Join thousands of professionals who trust WirePro for their electrical supply needs. Fast shipping, competitive prices, and expert support.",
+      "actions": [
+        { "label": "Shop All Products", "href": "#products", "variant": "highlight" },
+        { "label": "Request Quote", "href": "mailto:quotes@wirepro.com", "variant": "secondary", "external": true }
+      ],
+      "style": { "theme": "primary", "spacing": "xl", "alignment": "center" }
+    },
+    {
+      "id": "footer",
+      "type": "footer",
+      "logoText": "WirePro",
+      "companyName": "WirePro Electrical Supplies",
+      "description": "Your trusted partner for premium electrical wires and cables. Fast shipping, expert support, unbeatable quality.",
+      "columns": [
+        {
+          "title": "Products",
+          "links": [
+            { "label": "Residential Wires", "href": "#residential", "variant": "ghost" },
+            { "label": "Commercial Cables", "href": "#commercial", "variant": "ghost" },
+            { "label": "Industrial Solutions", "href": "#industrial", "variant": "ghost" },
+            { "label": "Accessories", "href": "#accessories", "variant": "ghost" }
+          ]
+        },
+        {
+          "title": "Support",
+          "links": [
+            { "label": "Technical Specs", "href": "#specs", "variant": "ghost" },
+            { "label": "Installation Guides", "href": "#guides", "variant": "ghost" },
+            { "label": "Certifications", "href": "#certs", "variant": "ghost" },
+            { "label": "Contact Us", "href": "#contact", "variant": "ghost" }
+          ]
+        },
+        {
+          "title": "Company",
+          "links": [
+            { "label": "About Us", "href": "#about", "variant": "ghost" },
+            { "label": "Shipping Policy", "href": "#shipping", "variant": "ghost" },
+            { "label": "Return Policy", "href": "#returns", "variant": "ghost" },
+            { "label": "Warranty", "href": "#warranty", "variant": "ghost" }
+          ]
+        }
+      ],
+      "social": [
+        { "platform": "LinkedIn", "href": "https://linkedin.com/company/wirepro", "icon": "in" },
+        { "platform": "Twitter", "href": "https://twitter.com/wirepro", "icon": "𝕏" },
+        { "platform": "Facebook", "href": "https://facebook.com/wirepro", "icon": "f" }
+      ],
+      "copyright": "© 2026 WirePro Electrical Supplies. All rights reserved.",
+      "style": { "theme": "dark", "spacing": "md" }
+    }
+  ]
+}

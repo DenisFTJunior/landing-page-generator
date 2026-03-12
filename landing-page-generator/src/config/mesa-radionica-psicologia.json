@@ -1,0 +1,326 @@
+{
+  "slug": "mesa-radionica-psicologia",
+  "route": "/mesa-radionica-psicologia",
+  "header": {
+    "logoText": "Dra. Helena",
+    "logoAlt": "Dra. Helena Psicologia Integrativa",
+    "maxVisibleItems": 6
+  },
+  "seo": {
+    "title": "Mesa Radionica Terapeutica | Psicologia e Autoconhecimento",
+    "description": "Sessoes de Mesa Radionica com abordagem psicologica para equilibrio emocional, clareza mental e desbloqueio de padroes.",
+    "canonical": "https://example.com/mesa-radionica-psicologia",
+    "openGraph": {
+      "title": "Mesa Radionica Terapeutica | Psicologia e Autoconhecimento",
+      "description": "Transforme ansiedade, bloqueios e autossabotagem com sessoes de Mesa Radionica guiadas por uma especialista em psicologia.",
+      "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1600&q=80",
+      "url": "https://example.com/mesa-radionica-psicologia",
+      "siteName": "Dra. Helena",
+      "type": "website"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "site": "@drahelena",
+      "creator": "@drahelena"
+    },
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Sessao de Mesa Radionica Terapeutica",
+        "provider": {
+          "@type": "Person",
+          "name": "Dra. Helena"
+        },
+        "serviceType": "Terapia Integrativa e Desenvolvimento Pessoal",
+        "description": "Atendimento individual com Mesa Radionica para harmonizacao energetica e suporte psicologico ao autoconhecimento.",
+        "areaServed": "Brasil",
+        "availableChannel": {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://example.com/mesa-radionica-psicologia"
+        }
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "title": "Mesa Radionica para desbloquear sua vida emocional",
+      "subtitle": "Psicologia integrativa para mulheres que querem clareza, leveza e direcao",
+      "body": "Eu te acompanho em um processo acolhedor e profundo para identificar padroes, liberar bloqueios e fortalecer sua autoestima com sessoes de Mesa Radionica.",
+      "media": {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Mulher em momento de introspeccao e autocuidado",
+        "width": 1200,
+        "height": 800,
+        "priority": true
+      },
+      "actions": [
+        { "label": "Agendar minha sessao", "href": "#cta", "variant": "highlight" },
+        { "label": "Como funciona", "href": "#como-funciona", "variant": "outline" }
+      ],
+      "style": {
+        "theme": "light",
+        "spacing": "xl",
+        "alignment": "left",
+        "background": "gradient",
+        "backgroundGradient": "linear-gradient(135deg, #fff8f2 0%, #fdeee6 50%, #f6e8ff 100%)"
+      }
+    },
+    {
+      "id": "beneficios",
+      "type": "features",
+      "title": "O que voce conquista com as sessoes",
+      "subtitle": "Beneficios reais para seu emocional e seu dia a dia",
+      "layout": "3-column",
+      "items": [
+        {
+          "icon": "🧠",
+          "title": "Clareza emocional",
+          "description": "Entenda com mais profundidade o que voce sente e por que repete certos padroes."
+        },
+        {
+          "icon": "💖",
+          "title": "Autoestima fortalecida",
+          "description": "Reconecte-se com seu valor pessoal e tome decisoes com mais seguranca."
+        },
+        {
+          "icon": "✨",
+          "title": "Desbloqueio energetico",
+          "description": "Trabalhe crencas e cargas emocionais que podem estar travando sua evolucao."
+        },
+        {
+          "icon": "🕊️",
+          "title": "Mais leveza mental",
+          "description": "Reduza sobrecarga, ansiedade e ruidos internos para viver com mais presenca."
+        },
+        {
+          "icon": "🎯",
+          "title": "Decisoes mais assertivas",
+          "description": "Ganhe foco para agir com coerencia entre mente, emocao e objetivos."
+        },
+        {
+          "icon": "🌷",
+          "title": "Autocuidado sustentavel",
+          "description": "Construa uma rotina emocional mais equilibrada com orientacoes praticas."
+        }
+      ],
+      "style": {
+        "theme": "secondary",
+        "spacing": "lg",
+        "alignment": "center"
+      }
+    },
+    {
+      "id": "como-funciona",
+      "type": "split",
+      "layout": "split-60-40",
+      "title": "Como funciona a Mesa Radionica comigo",
+      "subtitle": "Um processo terapeutico humano, etico e personalizado",
+      "body": "Na sessao, investigamos seu momento atual, objetivos e principais desafios emocionais. A Mesa Radionica e aplicada com foco terapeutico para harmonizar campos e abrir caminhos internos. Voce recebe direcionamentos praticos para continuar seu processo de autocuidado apos o encontro.",
+      "mediaPosition": "right",
+      "media": {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=1000&q=80",
+        "alt": "Atendimento terapeutico em ambiente acolhedor",
+        "width": 1000,
+        "height": 750
+      },
+      "actions": [
+        { "label": "Quero iniciar", "href": "#cta", "variant": "primary" }
+      ],
+      "style": {
+        "theme": "light",
+        "spacing": "lg",
+        "alignment": "left"
+      }
+    },
+    {
+      "id": "video",
+      "type": "video",
+      "title": "Assista: para quem e a Mesa Radionica",
+      "subtitle": "Entenda quando essa abordagem pode te ajudar",
+      "videoUrl": "https://www.youtube.com/watch?v=9No-FiEInLA",
+      "poster": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1200&q=80",
+      "controls": true,
+      "autoplay": false,
+      "style": {
+        "theme": "dark",
+        "spacing": "md",
+        "alignment": "center"
+      }
+    },
+    {
+      "id": "servicos",
+      "type": "cards",
+      "title": "Escolha o formato ideal para voce",
+      "subtitle": "Planos pensados para diferentes momentos da sua jornada",
+      "layout": "3-column",
+      "cardVariant": "white",
+      "items": [
+        {
+          "icon": "🌸",
+          "title": "Sessao Individual",
+          "description": "1 encontro de Mesa Radionica com foco no seu principal desafio emocional atual.",
+          "actions": [
+            { "label": "Reservar vaga", "href": "#cta", "variant": "teal" }
+          ]
+        },
+        {
+          "icon": "🌙",
+          "title": "Plano 3 Sessoes",
+          "description": "Acompanhamento para aprofundar desbloqueios e consolidar mudancas internas.",
+          "actions": [
+            { "label": "Quero acompanhamento", "href": "#cta", "variant": "sunset" }
+          ]
+        },
+        {
+          "icon": "👑",
+          "title": "Mentoria Terapeutica",
+          "description": "Processo premium com Mesa Radionica e direcionamento psicologico para metas pessoais.",
+          "actions": [
+            { "label": "Falar comigo", "href": "#cta", "variant": "outline" }
+          ]
+        }
+      ],
+      "style": {
+        "theme": "accent",
+        "spacing": "lg",
+        "alignment": "center"
+      }
+    },
+    {
+      "id": "testemunhos",
+      "type": "testimonials",
+      "title": "Historias de transformacao",
+      "subtitle": "Relatos de mulheres atendidas",
+      "layout": "3-column",
+      "items": [
+        {
+          "quote": "Cheguei sem direcao, com ansiedade constante. Apos as sessoes, consegui organizar minhas emocoes e voltar a confiar em mim.",
+          "author": "Mariana S.",
+          "role": "Empreendedora",
+          "rating": 5
+        },
+        {
+          "quote": "A combinacao da escuta psicologica com a Mesa Radionica foi essencial para eu sair de um ciclo de autossabotagem.",
+          "author": "Camila R.",
+          "role": "Designer",
+          "rating": 5
+        },
+        {
+          "quote": "Me senti acolhida do inicio ao fim. Hoje tenho mais clareza para tomar decisoes e impor limites.",
+          "author": "Patricia L.",
+          "role": "Gestora de RH",
+          "rating": 5
+        }
+      ],
+      "style": {
+        "theme": "secondary",
+        "spacing": "lg",
+        "alignment": "center"
+      }
+    },
+    {
+      "id": "faq",
+      "type": "faq",
+      "title": "Perguntas frequentes",
+      "subtitle": "Tire suas duvidas antes de agendar",
+      "items": [
+        {
+          "question": "A sessao de Mesa Radionica substitui terapia psicologica?",
+          "answer": "Nao. A Mesa Radionica e uma abordagem integrativa complementar. Quando necessario, recomendo continuidade ou encaminhamento para psicoterapia clinica."
+        },
+        {
+          "question": "As sessoes sao online ou presenciais?",
+          "answer": "Atendo online para todo o Brasil e presencialmente mediante disponibilidade."
+        },
+        {
+          "question": "Quantas sessoes sao recomendadas?",
+          "answer": "Depende do seu objetivo. Muitas clientes ja percebem mudancas na primeira sessao, mas processos mais profundos se beneficiam de acompanhamento."
+        },
+        {
+          "question": "Como faco para agendar?",
+          "answer": "Basta clicar em Agendar minha sessao e preencher o formulario para receber retorno com horarios disponiveis."
+        }
+      ],
+      "style": {
+        "theme": "light",
+        "spacing": "md",
+        "alignment": "left"
+      }
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "title": "Pronta para transformar sua energia e sua mente?",
+      "subtitle": "De o primeiro passo para uma vida mais equilibrada",
+      "body": "Agende sua sessao de Mesa Radionica e receba um atendimento acolhedor, estrategico e focado no seu momento.",
+      "actions": [
+        {
+          "label": "Agendar pelo WhatsApp",
+          "href": "https://wa.me/5500000000000",
+          "variant": "success",
+          "external": true
+        },
+        {
+          "label": "Enviar e-mail",
+          "href": "mailto:contato@drahelena.com",
+          "variant": "ghost",
+          "external": true
+        }
+      ],
+      "style": {
+        "theme": "primary",
+        "spacing": "xl",
+        "alignment": "center",
+        "background": "gradient",
+        "backgroundGradient": "linear-gradient(135deg, #2f1f3d 0%, #5e3a6d 55%, #9b5f86 100%)"
+      }
+    },
+    {
+      "id": "footer",
+      "type": "footer",
+      "companyName": "Dra. Helena Psicologia Integrativa",
+      "description": "Mesa Radionica com olhar psicologico para mulheres em busca de autoconhecimento, equilibrio emocional e expansao pessoal.",
+      "columns": [
+        {
+          "title": "Servicos",
+          "links": [
+            { "label": "Sessao Individual", "href": "#servicos", "variant": "ghost" },
+            { "label": "Plano 3 Sessoes", "href": "#servicos", "variant": "ghost" },
+            { "label": "Mentoria Terapeutica", "href": "#servicos", "variant": "ghost" }
+          ]
+        },
+        {
+          "title": "Empresa",
+          "links": [
+            { "label": "Como funciona", "href": "#como-funciona", "variant": "ghost" },
+            { "label": "Depoimentos", "href": "#testemunhos", "variant": "ghost" },
+            { "label": "FAQ", "href": "#faq", "variant": "ghost" }
+          ]
+        },
+        {
+          "title": "Contato",
+          "links": [
+            { "label": "WhatsApp", "href": "https://wa.me/5500000000000", "variant": "ghost", "external": true },
+            { "label": "E-mail", "href": "mailto:contato@drahelena.com", "variant": "ghost", "external": true },
+            { "label": "Instagram", "href": "https://instagram.com/drahelena", "variant": "ghost", "external": true }
+          ]
+        }
+      ],
+      "social": [
+        { "platform": "Instagram", "href": "https://instagram.com/drahelena", "icon": "IG" },
+        { "platform": "YouTube", "href": "https://youtube.com/@drahelena", "icon": "YT" }
+      ],
+      "copyright": "Copyright 2026 Dra. Helena Psicologia Integrativa. Todos os direitos reservados.",
+      "style": {
+        "theme": "dark",
+        "spacing": "lg",
+        "alignment": "left"
+      }
+    }
+  ]
+}

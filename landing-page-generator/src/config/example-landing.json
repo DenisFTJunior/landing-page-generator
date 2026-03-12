@@ -1,0 +1,308 @@
+{
+  "slug": "example",
+  "route": "/",
+  "header": {
+    "logoImage": "/assets/Logo.svg",
+    "logoAlt": "logo",
+    "maxVisibleItems": 5
+  },
+  "seo": {
+    "title": "Moonlight — Ship Faster, Scale Better",
+    "description": "Moonlight helps modern teams build, deploy, and scale web applications with zero friction. Start free today.",
+    "canonical": "https://acme.example.com",
+    "openGraph": {
+      "title": "Moonlight — Ship Faster, Scale Better",
+      "description": "Build, deploy, and scale web applications with zero friction.",
+      "image": "https://picsum.photos/1200/630",
+      "url": "https://acme.example.com",
+      "siteName": "Moonlight",
+      "type": "website"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "site": "@acme",
+      "creator": "@acme"
+    },
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Moonlight",
+        "url": "https://acme.example.com"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Acme Inc.",
+        "url": "https://acme.example.com",
+        "logo": "https://picsum.photos/200/60"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "title": "Ship Faster. Scale Better.",
+      "subtitle": "The modern platform for ambitious teams.",
+      "body": "Build production-ready web applications in minutes, not months. Acme handles the infrastructure so you can focus on what matters — your product.",
+      "media": {
+        "type": "image",
+        "src": "https://picsum.photos/800/600",
+        "alt": "Moonlight dashboard showing deployment metrics",
+        "width": 800,
+        "height": 600,
+        "priority": true
+      },
+      "actions": [
+        { "label": "Start Free Trial", "href": "#cta", "variant": "highlight" },
+        { "label": "Watch Demo", "href": "#video", "variant": "outline" }
+      ],
+      "style": {
+        "theme": "light",
+        "spacing": "xl",
+        "typography": {
+          "titleColor": "#0f172a",
+          "titleSize": "clamp(2.3rem, 1.9rem + 2.4vw, 3.8rem)",
+          "titleLineHeight": "1em",
+          "subtitleColor": "#334155",
+          "subtitleSize": "clamp(1.1rem, 1rem + 0.6vw, 1.35rem)",
+          "bodyTextColor": "#334155",
+          "bodyTextSize": "clamp(1rem, 0.95rem + 0.4vw, 1.2rem)",
+          "lineHeight": "1.6"
+        }
+      }
+    },
+    {
+      "id": "features",
+      "type": "features",
+      "title": "Everything You Need",
+      "subtitle": "Powerful features designed for modern development workflows.",
+      "layout": "3-column",
+      "items": [
+        {
+          "icon": "⚡",
+          "title": "Lightning Fast Deploys",
+          "description": "Push to production in under 10 seconds with atomic deployments and instant rollbacks."
+        },
+        {
+          "icon": "🔒",
+          "title": "Enterprise Security",
+          "description": "SOC 2 compliant with automatic SSL, DDoS protection, and role-based access controls."
+        },
+        {
+          "icon": "📊",
+          "title": "Real-Time Analytics",
+          "description": "Monitor performance, track errors, and optimize user experience with built-in observability."
+        },
+        {
+          "icon": "🌍",
+          "title": "Global Edge Network",
+          "description": "Serve content from 300+ edge locations worldwide for sub-50ms response times."
+        },
+        {
+          "icon": "🔄",
+          "title": "CI/CD Built-In",
+          "description": "Automatic builds, preview deployments, and seamless Git integration out of the box."
+        },
+        {
+          "icon": "🧩",
+          "title": "Plugin Ecosystem",
+          "description": "Extend your workflow with 200+ integrations for databases, auth, payments, and more."
+        }
+      ],
+      "style": {
+        "theme": "light",
+        "spacing": "lg",
+        "alignment": "center",
+        "typography": {
+          "titleColor": "#0b132b",
+          "titleLineHeight": "1em",
+          "bodyTextColor": "#334155",
+          "bodyTextSize": "1rem"
+        }
+      }
+    },
+    {
+      "id": "about",
+      "type": "split",
+      "layout": "split-50-50",
+      "title": "Built for Teams That Move Fast",
+      "body": "Our platform was designed from the ground up to eliminate bottlenecks in the development workflow. From local development to global production, every step is optimized for speed, reliability, and developer happiness.",
+      "media": {
+        "type": "image",
+        "src": "https://picsum.photos/700/500",
+        "alt": "Team collaboration on the Moonlight",
+        "width": 700,
+        "height": 500
+      },
+      "mediaPosition": "right",
+      "actions": [
+        { "label": "Learn More", "href": "/about", "variant": "outline" }
+      ],
+      "style": {
+        "theme": "light",
+        "spacing": "lg",
+        "typography": {
+          "titleLineHeight": "1em",
+          "bodyTextColor": "#334155",
+          "bodyTextSize": "1.02rem"
+        }
+      }
+    },
+    {
+      "id": "video",
+      "type": "video",
+      "title": "See Acme in Action",
+      "subtitle": "A 2-minute walkthrough of how teams use Acme to ship 10x faster.",
+      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "controls": true,
+      "style": { "theme": "light", "spacing": "lg", "alignment": "center", "background": "none" }
+    },
+    {
+      "id": "cards",
+      "type": "cards",
+      "title": "Flexible Plans for Every Team",
+      "subtitle": "Start free, scale without limits.",
+      "layout": "3-column",
+      "cardVariant": "gradient",
+      "items": [
+        {
+          "icon": "🚀",
+          "title": "Starter",
+          "description": "Perfect for side projects and small teams. Includes 3 team members, 10 projects, and community support.",
+          "actions": [
+            { "label": "Get Started Free", "href": "#cta", "variant": "outline" }
+          ]
+        },
+        {
+          "icon": "💼",
+          "title": "Pro",
+          "description": "For growing teams that need more power. Unlimited projects, priority support, and advanced analytics.",
+          "actions": [
+            { "label": "Start Pro Trial", "href": "#cta", "variant": "primary" }
+          ]
+        },
+        {
+          "icon": "🏢",
+          "title": "Enterprise",
+          "description": "Custom solutions for large organizations. Dedicated infrastructure, SLA guarantees, and 24/7 support.",
+          "actions": [
+            { "label": "Contact Sales", "href": "/contact", "variant": "secondary" }
+          ]
+        }
+      ],
+      "style": { "theme": "light", "spacing": "lg", "alignment": "center", "background": "none" }
+    },
+    {
+      "id": "testimonials",
+      "type": "testimonials",
+      "title": "Trusted by Thousands of Teams",
+      "subtitle": "See what our customers have to say.",
+      "layout": "3-column",
+      "items": [
+        {
+          "quote": "Acme cut our deployment time from 30 minutes to under 10 seconds. Our team has never been more productive.",
+          "author": "Sarah Chen",
+          "role": "CTO at TechFlow",
+          "rating": 5
+        },
+        {
+          "quote": "The developer experience is unmatched. Preview deployments and instant rollbacks have saved us countless hours.",
+          "author": "Marcus Johnson",
+          "role": "Lead Engineer at ScaleUp",
+          "rating": 5
+        },
+        {
+          "quote": "We migrated from three different tools to just Acme. Simpler, faster, and half the cost.",
+          "author": "Elena Rodriguez",
+          "role": "VP Engineering at DataPulse",
+          "rating": 4
+        }
+      ],
+      "style": { "theme": "light", "spacing": "lg", "alignment": "center", "background": "solid" }
+    },
+    {
+      "id": "faq",
+      "type": "faq",
+      "title": "Frequently Asked Questions",
+      "subtitle": "Everything you need to know about getting started.",
+      "items": [
+        {
+          "question": "How long does it take to get started?",
+          "answer": "You can deploy your first project in under 5 minutes. Sign up, connect your Git repository, and push. Acme handles the rest automatically."
+        },
+        {
+          "question": "Do you offer a free plan?",
+          "answer": "Yes! Our Starter plan is completely free and includes 3 team members, 10 projects, and community support. No credit card required."
+        },
+        {
+          "question": "Can I migrate from my current provider?",
+          "answer": "Absolutely. We offer one-click migration tools for Vercel, Netlify, and AWS. Most teams complete migration in under an hour."
+        },
+        {
+          "question": "What frameworks do you support?",
+          "answer": "We support all major frameworks including Next.js, Remix, Astro, Nuxt, SvelteKit, and any static site generator. If it builds, it deploys."
+        },
+        {
+          "question": "Is there an SLA for enterprise customers?",
+          "answer": "Enterprise plans include a 99.99% uptime SLA, dedicated support channels, and custom infrastructure options. Contact sales for details."
+        }
+      ],
+      "style": { "theme": "light", "spacing": "lg", "alignment": "center" }
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "title": "Ready to Ship Faster?",
+      "subtitle": "Join 10,000+ teams already building with Acme.",
+      "body": "Start your free trial today. No credit card required.",
+      "actions": [
+        { "label": "Start Free Trial", "href": "https://app.acme.example.com/signup", "variant": "secondary", "external": true },
+        { "label": "Talk to Sales", "href": "/contact", "variant": "outline" }
+      ],
+      "style": { "theme": "primary", "spacing": "xl", "alignment": "center" }
+    },
+    {
+      "id": "footer",
+      "type": "footer",
+      "companyName": "Moonlight",
+      "description": "Build, deploy, and scale modern web applications with zero friction.",
+      "columns": [
+        {
+          "title": "Product",
+          "links": [
+            { "label": "Features", "href": "#features", "variant": "ghost" },
+            { "label": "Pricing", "href": "#cards", "variant": "ghost" },
+            { "label": "Documentation", "href": "https://docs.acme.example.com", "variant": "ghost", "external": true },
+            { "label": "Changelog", "href": "/changelog", "variant": "ghost" }
+          ]
+        },
+        {
+          "title": "Company",
+          "links": [
+            { "label": "About", "href": "/about", "variant": "ghost" },
+            { "label": "Blog", "href": "/blog", "variant": "ghost" },
+            { "label": "Careers", "href": "/careers", "variant": "ghost" },
+            { "label": "Contact", "href": "/contact", "variant": "ghost" }
+          ]
+        },
+        {
+          "title": "Legal",
+          "links": [
+            { "label": "Privacy Policy", "href": "/privacy", "variant": "ghost" },
+            { "label": "Terms of Service", "href": "/terms", "variant": "ghost" },
+            { "label": "Cookie Policy", "href": "/cookies", "variant": "ghost" }
+          ]
+        }
+      ],
+      "social": [
+        { "platform": "Twitter", "href": "https://twitter.com/acme" },
+        { "platform": "GitHub", "href": "https://github.com/acme" },
+        { "platform": "LinkedIn", "href": "https://linkedin.com/company/acme" }
+      ],
+      "copyright": "© 2026 Acme Inc. All rights reserved.",
+      "style": { "theme": "dark", "spacing": "lg" }
+    }
+  ]
+}
